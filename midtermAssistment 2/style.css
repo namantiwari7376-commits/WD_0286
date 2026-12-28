@@ -1,0 +1,130 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #303030;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Outer Container */
+.container {
+    background-color: #b5f0df;
+    width: 80%;
+    max-width: 780px;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+/* Form Box */
+.form-box {
+    background-color: #d4f7ed;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #263d38;
+}
+
+/* Input Groups */
+.input-group {
+    margin-bottom: 25px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: #263d38;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+select {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-bottom: 2px solid #a4c9bd;
+    background: transparent;
+    outline: none;
+    font-size: 15px;
+}
+
+/* Gender Section */
+.gender {
+    margin-bottom: 25px;
+}
+
+.options {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.options input {
+    accent-color: #70566e;
+}
+
+.options span {
+    margin-right: 15px;
+    font-weight: bold;
+}
+
+/* Terms and Conditions */
+.terms {
+    margin: 25px 0;
+}
+
+.terms input {
+    accent-color: #70566e;
+}
+
+.terms label {
+    display: inline;
+    margin-left: 5px;
+}
+
+/* Register Button */
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: #70566e;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #574052;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    .form-box {
+        padding: 25px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+}
